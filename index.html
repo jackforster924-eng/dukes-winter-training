@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Dukes Elite Winter Training</title>
+<meta name="claude:search" content="Registration flyer for Dukes Elite lacrosse Winter Training, December 2026, Classes of 2027-2034. Shows six training dates, times by age bracket, location, price, the Dukes15 discount code, and a tabbed sign-up table with 36 LeagueApps registration buttons organized by date, High School or Middle School bracket, and position (Defense, Offense, Goalies). Styled as a bold navy-and-gold sports program schedule/flyer.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Work+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500&display=swap" rel="stylesheet">
+<style>
+  /* Single committed visual world: navy + gold sports program, same in light or dark OS mode. */
+  :root {
+    --navy-950: #070e1c;
+    --navy-900: #0b1930;
+    --navy-800: #122343;
+    --navy-700: #1a3156;
+    --navy-600: #24416d;
+    --line: #2b4a78;
+    --gold-500: #e2ae3c;
+    --gold-400: #eec164;
+    --gold-100: #fbe9c2;
+    --paper: #f4efe3;
+    --ink-soft: #b9c7dd;
+    --ink-faint: #7d91b3;
+    --good: #5bb97e;
+    --warn-bg: #3a2a10;
+    --warn-border: #e2ae3c;
+    --font-display: 'Bebas Neue', 'Arial Narrow', sans-serif;
+    --font-body: 'Work Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    color-scheme: dark;
+  }
+
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    background: var(--navy-950);
+    color: var(--paper);
+    font-family: var(--font-body);
+    font-size: 16px;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .wrap { max-width: 920px; margin: 0 auto; padding: 0 20px 64px; }
+
+  /* ---------- Hero ---------- */
+  .hero {
+    position: relative;
+    overflow: hidden;
+    background:
+      radial-gradient(1100px 420px at 85% -10%, rgba(226,174,60,0.16), transparent 60%),
+      linear-gradient(180deg, var(--navy-900) 0%, var(--navy-950) 100%);
+    border-bottom: 1px solid var(--line);
+    padding: 46px 20px 34px;
+  }
+  .hero-inner { max-width: 920px; margin: 0 auto; }
+  .hero-kicker {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--gold-400);
+    background: rgba(226,174,60,0.1);
+    border: 1px solid rgba(226,174,60,0.35);
+    padding: 6px 12px;
+    border-radius: 999px;
+  }
+  .hero-kicker svg { width: 14px; height: 14px; flex: none; }
+  h1.brand {
+    font-family: var(--font-display);
+    font-weight: 400;
+    letter-spacing: 0.01em;
+    font-size: clamp(52px, 11vw, 92px);
+    line-height: 0.92;
+    margin: 18px 0 2px;
+    color: var(--paper);
+    text-wrap: balance;
+  }
+  h1.brand em {
+    font-style: normal;
+    color: var(--gold-400);
+  }
+  .hero-sub {
+    font-size: clamp(16px, 2.6vw, 19px);
+    color: var(--ink-soft);
+    max-width: 60ch;
+    margin: 6px 0 22px;
+  }
+  .hero-facts {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1px;
+    background: var(--line);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    overflow: hidden;
+  }
+  .hero-fact {
+    background: var(--navy-900);
+    padding: 14px 16px;
+  }
+  .hero-fact .num {
+    font-family: var(--font-display);
+    font-size: 28px;
+    color: var(--gold-400);
+    line-height: 1;
+  }
+  .hero-fact .lbl {
+    font-size: 12px;
+    color: var(--ink-faint);
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    margin-top: 4px;
+  }
+  @media (max-width: 560px) {
+    .hero-facts { grid-template-columns: repeat(2, 1fr); }
+  }
+
+  /* ---------- Section shell ---------- */
+  section { padding: 40px 0; border-bottom: 1px solid var(--line); }
+  section:last-of-type { border-bottom: none; }
+  .section-head { display: flex; align-items: center; gap: 10px; margin-bottom: 18px; }
+  .section-head svg { width: 20px; height: 20px; color: var(--gold-400); flex: none; }
+  .section-head h2 {
+    font-family: var(--font-display);
+    font-weight: 400;
+    font-size: 26px;
+    letter-spacing: 0.02em;
+    margin: 0;
+    color: var(--paper);
+  }
+  .section-head .tag {
+    margin-left: auto;
+    font-size: 12px;
+    color: var(--ink-faint);
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+  }
+
+  /* ---------- Dates / times ---------- */
+  .date-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+  }
+  @media (max-width: 640px) { .date-grid { grid-template-columns: repeat(2, 1fr); } }
+  .date-card {
+    background: var(--navy-900);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 12px 14px;
+  }
+  .date-card .dow { font-size: 12px; color: var(--ink-faint); text-transform: uppercase; letter-spacing: 0.06em; }
+  .date-card .dom { font-family: var(--font-display); font-size: 26px; color: var(--paper); line-height: 1.1; }
+  .date-card .loc-flag { font-size: 11px; color: var(--gold-400); margin-top: 4px; font-weight: 600; }
+
+  .time-table { width: 100%; border-collapse: collapse; margin-top: 18px; }
+  .time-table td { padding: 12px 14px; border: 1px solid var(--line); font-size: 15px; }
+  .time-table td:first-child { color: var(--ink-soft); width: 60%; }
+  .time-table td:last-child {
+    font-family: var(--font-display);
+    font-size: 19px;
+    letter-spacing: 0.02em;
+    color: var(--gold-400);
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* ---------- Location ---------- */
+  .loc-card {
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+    background: var(--navy-900);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 18px;
+  }
+  .loc-card svg { width: 26px; height: 26px; color: var(--gold-400); flex: none; margin-top: 2px; }
+  .loc-card .name { font-weight: 700; font-size: 17px; }
+  .loc-card .addr { color: var(--ink-soft); margin-top: 2px; }
+  .loc-card a.directions {
+    display: inline-block;
+    margin-top: 10px;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--gold-400);
+    text-decoration: none;
+    border-bottom: 1px solid rgba(226,174,60,0.5);
+  }
+
+  /* ---------- Structure ---------- */
+  .structure { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  @media (max-width: 560px) { .structure { grid-template-columns: 1fr; } }
+  .structure .block {
+    background: var(--navy-900);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 16px;
+  }
+  .structure .mins { font-family: var(--font-display); font-size: 34px; color: var(--gold-400); line-height: 1; }
+  .structure .desc { color: var(--ink-soft); font-size: 14px; margin-top: 6px; }
+
+  .staff-list { display: flex; flex-wrap: wrap; gap: 8px; }
+  .staff-chip {
+    font-size: 14px;
+    padding: 7px 13px;
+    background: var(--navy-900);
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    color: var(--ink-soft);
+  }
+
+  /* ---------- Price / discount ---------- */
+  .money-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  @media (max-width: 560px) { .money-row { grid-template-columns: 1fr; } }
+  .money-card {
+    border-radius: 12px;
+    padding: 18px;
+    border: 1px solid var(--line);
+    background: var(--navy-900);
+  }
+  .money-card .lbl { font-size: 12px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--ink-faint); }
+  .money-card .big { font-family: var(--font-display); font-size: 36px; color: var(--paper); margin-top: 4px; }
+  .money-card.discount { background: linear-gradient(135deg, rgba(226,174,60,0.14), rgba(226,174,60,0.03)); border-color: rgba(226,174,60,0.5); }
+  .code-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 10px;
+    font-family: var(--font-display);
+    font-size: 22px;
+    letter-spacing: 0.06em;
+    color: var(--navy-950);
+    background: var(--gold-400);
+    padding: 7px 16px;
+    border-radius: 8px;
+  }
+  .money-card .sub { font-size: 13px; color: var(--ink-soft); margin-top: 8px; }
+
+  /* ---------- Urgency banner ---------- */
+  .banner {
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+    background: var(--warn-bg);
+    border: 1px solid var(--warn-border);
+    border-radius: 12px;
+    padding: 16px 18px;
+  }
+  .banner svg { width: 22px; height: 22px; color: var(--gold-400); flex: none; margin-top: 1px; }
+  .banner .t { font-weight: 700; color: var(--gold-100); }
+  .banner .d { color: var(--ink-soft); font-size: 14px; margin-top: 3px; }
+
+  /* ---------- Register tabs ---------- */
+  .tabs input { position: absolute; opacity: 0; pointer-events: none; }
+  .tab-labels { display: flex; gap: 8px; margin-bottom: 16px; }
+  .tab-labels label {
+    cursor: pointer;
+    font-weight: 700;
+    font-size: 14px;
+    padding: 10px 16px;
+    border-radius: 9px;
+    border: 1px solid var(--line);
+    background: var(--navy-900);
+    color: var(--ink-soft);
+    user-select: none;
+    flex: 1;
+    text-align: center;
+  }
+  .tab-labels label .sub { display: block; font-weight: 500; font-size: 12px; color: var(--ink-faint); margin-top: 2px; }
+  #tab-hs:checked ~ .tab-labels label[for="tab-hs"],
+  #tab-ms:checked ~ .tab-labels label[for="tab-ms"] {
+    background: var(--gold-400);
+    border-color: var(--gold-400);
+    color: var(--navy-950);
+  }
+  #tab-hs:checked ~ .tab-labels label[for="tab-hs"] .sub,
+  #tab-ms:checked ~ .tab-labels label[for="tab-ms"] .sub {
+    color: rgba(7,14,28,0.65);
+  }
+  .tab-labels label:focus-within, .tab-labels label:has(input:focus-visible) { outline: 2px solid var(--gold-400); outline-offset: 2px; }
+
+  .panel { display: none; }
+  #tab-hs:checked ~ .panels .panel-hs { display: block; }
+  #tab-ms:checked ~ .panels .panel-ms { display: block; }
+
+  .reg-scroll { overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; }
+  table.reg {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 560px;
+    background: var(--navy-900);
+  }
+  table.reg th {
+    text-align: left;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.07em;
+    color: var(--ink-faint);
+    font-weight: 600;
+    padding: 12px 14px;
+    border-bottom: 1px solid var(--line);
+  }
+  table.reg th.posth { text-align: center; }
+  table.reg td {
+    padding: 10px 14px;
+    border-bottom: 1px solid var(--line);
+    vertical-align: middle;
+  }
+  table.reg tr:last-child td { border-bottom: none; }
+  table.reg td.datecell {
+    font-family: var(--font-display);
+    font-size: 19px;
+    color: var(--paper);
+    letter-spacing: 0.02em;
+    white-space: nowrap;
+  }
+  table.reg td.datecell .dow { display: block; font-family: var(--font-body); font-size: 11px; color: var(--ink-faint); text-transform: uppercase; letter-spacing: 0.06em; }
+  table.reg td.datecell .locflag { display: block; font-family: var(--font-body); font-size: 10px; font-weight: 700; color: var(--gold-400); text-transform: none; letter-spacing: 0; margin-top: 2px; }
+  table.reg td.btncell { text-align: center; }
+
+  a.btn {
+    display: inline-block;
+    font-family: var(--font-body);
+    font-weight: 700;
+    font-size: 13px;
+    letter-spacing: 0.02em;
+    color: var(--navy-950);
+    background: var(--gold-400);
+    padding: 8px 14px;
+    border-radius: 7px;
+    text-decoration: none;
+    transition: transform 0.08s ease, background 0.15s ease;
+    white-space: nowrap;
+  }
+  a.btn:hover { background: var(--gold-100); }
+  a.btn:active { transform: translateY(1px); }
+
+  .reg-note { font-size: 13px; color: var(--ink-faint); margin-top: 12px; }
+
+  footer {
+    padding: 36px 0 8px;
+    text-align: center;
+    color: var(--ink-faint);
+    font-size: 14px;
+  }
+  footer .sign { color: var(--gold-400); font-family: var(--font-display); font-size: 20px; letter-spacing: 0.03em; margin-bottom: 6px; }
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <div class="hero-inner">
+    <span class="hero-kicker">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l2.4 7.2H22l-6 4.4 2.3 7.1-6.3-4.5-6.3 4.5 2.3-7.1-6-4.4h7.6z"/></svg>
+      Elite &middot; Classes of 2027&ndash;2034
+    </span>
+    <h1 class="brand">DUKES <em>WINTER</em><br>TRAINING</h1>
+    <p class="hero-sub">Six sessions over the holiday break. Elite/experienced players only.</p>
+    <div class="hero-facts">
+      <div class="hero-fact"><div class="num">6</div><div class="lbl">Sessions</div></div>
+      <div class="hero-fact"><div class="num">$65</div><div class="lbl">Per session</div></div>
+      <div class="hero-fact"><div class="num">25%</div><div class="lbl">Dukes discount</div></div>
+      <div class="hero-fact"><div class="num">8</div><div class="lbl">Coaches</div></div>
+    </div>
+  </div>
+</div>
+
+<div class="wrap">
+
+  <section>
+    <div class="section-head">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+      <h2>Training Dates</h2>
+    </div>
+    <div class="date-grid">
+      <div class="date-card"><div class="dow">Monday</div><div class="dom">12/14</div><div class="loc-flag">La Salle HS &mdash; Flannery Field</div></div>
+      <div class="date-card"><div class="dow">Thursday</div><div class="dom">12/17</div></div>
+      <div class="date-card"><div class="dow">Monday</div><div class="dom">12/21</div></div>
+      <div class="date-card"><div class="dow">Wednesday</div><div class="dom">12/23</div></div>
+      <div class="date-card"><div class="dow">Monday</div><div class="dom">12/28</div></div>
+      <div class="date-card"><div class="dow">Tuesday</div><div class="dom">12/29</div></div>
+    </div>
+    <table class="time-table">
+      <tr><td>Classes of 2031&ndash;2034 (Middle School)</td><td>6:00&ndash;7:15 PM</td></tr>
+      <tr><td>Classes of 2027&ndash;2030 (High School)</td><td>7:15&ndash;8:30 PM</td></tr>
+    </table>
+  </section>
+
+  <section>
+    <div class="section-head">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-5.2-9.5-9A5.5 5.5 0 0 1 12 6a5.5 5.5 0 0 1 9.5 6C19 15.8 12 21 12 21z"/></svg>
+      <h2>Location</h2>
+    </div>
+    <div class="loc-card" style="margin-bottom:10px;">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+      <div>
+        <div class="name">12/14 &mdash; La Salle College HS, Flannery Field</div>
+        <a class="directions" href="https://maps.google.com/?q=La+Salle+College+High+School+Flannery+Field+Wyndmoor+PA" target="_blank" rel="noopener">Get directions &rarr;</a>
+      </div>
+    </div>
+    <div class="loc-card">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+      <div>
+        <div class="name">12/17&ndash;12/29 &mdash; Arcadia University Indoor Bubble</div>
+        <div class="addr">450 S. Easton Road, Glenside, PA 19038</div>
+        <a class="directions" href="https://maps.google.com/?q=450+S.+Easton+Road,+Glenside,+PA+19038" target="_blank" rel="noopener">Get directions &rarr;</a>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="section-head">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+      <h2>Session Structure</h2>
+    </div>
+    <div class="structure">
+      <div class="block">
+        <div class="mins">55 min</div>
+        <div class="desc">Positional skills, by position group</div>
+      </div>
+      <div class="block">
+        <div class="mins">20 min</div>
+        <div class="desc">Live reps vs. defense and goalies</div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="section-head">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+      <h2>Coaching Staff</h2>
+    </div>
+    <div class="staff-list">
+      <span class="staff-chip">Shane Sturgis</span>
+      <span class="staff-chip">Jack Forster</span>
+      <span class="staff-chip">Rob Forster</span>
+      <span class="staff-chip">Tucker Durkin</span>
+      <span class="staff-chip">Ryne Adolph</span>
+      <span class="staff-chip">Griff McGinley</span>
+      <span class="staff-chip">Aharon Bloshuk</span>
+      <span class="staff-chip">Hunter Aquino</span>
+    </div>
+  </section>
+
+  <section>
+    <div class="section-head">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="6" width="20" height="12" rx="2"/><path d="M2 10h20M7 15h3"/></svg>
+      <h2>Price &amp; Discount</h2>
+    </div>
+    <div class="money-row">
+      <div class="money-card">
+        <div class="lbl">Price</div>
+        <div class="big">$65<span style="font-size:16px;color:var(--ink-faint);"> / session</span></div>
+        <div class="sub">Pay per session on LeagueApps.</div>
+      </div>
+      <div class="money-card discount">
+        <div class="lbl">Dukes families discount</div>
+        <div class="code-pill">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20.59 13.41L13.42 20.58a2 2 0 0 1-2.83 0l-8-8A2 2 0 0 1 2 11.17V4a2 2 0 0 1 2-2h7.17a2 2 0 0 1 1.41.59l8 8a2 2 0 0 1 .01 2.82z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg>
+          Winter25
+        </div>
+        <div class="sub">25% off at checkout.</div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="banner">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 9v4M12 17h.01M10.3 3.9L1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg>
+      <div>
+        <div class="t">Spots are limited. Dukes families get priority.</div>
+        <div class="d">Unfilled spots open to the public Thursday. Register now.</div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="section-head">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+      <h2>Register</h2>
+      <span class="tag">36 sessions &middot; pick your group</span>
+    </div>
+
+    <div class="tabs">
+      <input type="radio" name="agegroup" id="tab-hs" checked>
+      <input type="radio" name="agegroup" id="tab-ms">
+      <div class="tab-labels">
+        <label for="tab-hs">High School<span class="sub">Classes of 2027&ndash;2030 &middot; 7:15&ndash;8:30 PM</span></label>
+        <label for="tab-ms">Middle School<span class="sub">Classes of 2031&ndash;2034 &middot; 6:00&ndash;7:15 PM</span></label>
+      </div>
+
+      <div class="panels">
+        <div class="panel panel-hs">
+          <div class="reg-scroll">
+            <table class="reg">
+              <tr><th>Date</th><th class="posth">Defense</th><th class="posth">Offense</th><th class="posth">Goalies</th></tr>
+              <tr>
+                <td class="datecell"><span class="dow">Mon</span>12/14<span class="locflag">La Salle HS</span></td>
+                <td class="btncell"><a class="btn" href="https://blueandgoldlax.leagueapps.com/events/5243231-defense-training-session-1214" target="_blank" rel="noopener">Register</a></td>
+                <td class="btncell"><a class="btn" href="https://blueandgoldlax.leagueapps.com/events/5243270-offense-training-session-1214" target="_blank" rel="noopener">Register</a></td>
+                <td class="btncell"><a class="btn" href="https://blueandgoldlax.leagueapps.com/events/5243260-goalie-training-session-1214" target="_blank" rel="noopener">Register</a></td>
+              </tr>
+              <tr>
+                <td class="datecell"><span class="dow">Thu</span>12/17</td>
+                <td class="btncell"><a class="btn" href="https://blueandgoldlax.leagueapps.com/events/5243232-defense-training-session-1217" target="_blank" rel="noopener">Register</a></td>
+                <td class="btncell"><a class="btn" href="https://blueandgoldlax.leagueapps.com/events/5243271-offense-training-session-1217" target="_blank" rel="noopener">Register</a></td>
+                <td class="btncell"><a class="btn" href="https://blueandgoldlax.leagueapps.com/events/5243261-goalie-training-session-1217" target="_blank" rel="noopener">Register</a></td>
+              </tr>
+              <tr>
+                <td class="datecell"><span class="dow">Mon</span>12/21</td>
+                <td class="btncell"><a class="btn" href="https://blueandgoldlax.leagueapps.com/events/5243233-defense-training-session-1221" target="_blank" rel="noopener">Register</a></td>
+                <td class="btncell"><a class="btn" href="https://blueandgoldlax.leagueapps.com/events/5243272-offense-training-session-1221" target="_blank" rel="noopener">Register</a></td>
+                <td class="btncell"><a class="btn" href="https://blueandgoldlax.leagueapps.com/events/5243262-goalie-training-session-1221" target="_blank" rel="noopener">Register</a></td>
+              </tr>
+              <tr>
+                <td class="datecell"><span class="dow">Wed</span>12/23</td>
+                <td class="btncell"><a class="btn" href="https://blueandgoldlax.leagueapps.com/events/5243234-defense-training-session-1223" target="_blank" rel="noopener">Register</a></td>
+                <td class="btncell"><a class="btn" href="https://blueandgoldlax.leagueapps.com/events/5243273-offense-training-session-1223" target="_blank" rel="noopener">Register</a></td>
+                <td class="btncell"><a class="btn" href="https://blueandgoldlax.leagueapps.com/events/5243263-goalie-training-session-1223" target="_blank" rel="noopener">Register</a></td>
+              </tr>
+              <tr>
+                <td class="datecell"><span class="dow">Mon</span>12/28</td>
+                <td class="btncell"><a class="btn" href="https://blueandgoldlax.leagueapps.com/events/5243235-defense-training-session-1228" target="_blank" rel="noopener">Register</a></td>
+                <td class="btncell"><a class="btn" href="https://blueandgoldlax.leagueapps.com/events/5243274-offense-training-session-1228" target="_blank" rel="noopener">Register</a></td>
+                <td class="btncell"><a class="btn" href="https://blueandgoldlax.leagueapps.com/events/5243264-goalie-training-session-1228" target="_blank" rel="noopener">Register</a></td>
+              </tr>
+              <tr>
+                <td class="datecell"><span class="dow">Tue</span>12/29</td>
+                <td class="btncell"><a class="btn" href="https://blueandgoldlax.leagueapps.com/events/5243236-defense-training-session-1229" target="_blank" rel="noopener">Register</a></td>
+                <td class="btncell"><a class="btn" href="https://blueandgoldlax.leagueapps.com/events/5243275-offense-training-session-1229" target="_blank" rel="noopener">Register</a></td>
+                <td class="btncell"><a class="btn" href="https://blueandgoldlax.leagueapps.com/events/5243265-goalie-training-session-1229" target="_blank" rel="noopener">Register</a></td>
+              </tr>
+            </table>
+          </div>
+        </div>
+
+        <div class="panel panel-ms">
+          <div class="reg-scroll">
+            <table class="reg">
+              <tr><th>Date</th><th class="posth">Defense</th><th class="posth">Offense</th><th class="posth">Goalies</th></tr>
+              <tr>
+                <td class="datecell"><span class="dow">Mon</span>12/14<span class="locflag">La Salle HS</span></td>
+                <td class="btncell"><a class="btn" href="https://blueandgoldlax.leagueapps.com/events/5242798-defense-training-session-1214" target="_blank" rel="noopener">Register</a></td>
+                <td class="btncell"><a class="btn" href="https://blueandgoldlax.leagueapps.com/events/5242719-offense-training-session-1214" target="_blank" rel="noopener">Register</a></td>
+                <td class="btncell"><a class="btn" href="https://blueandgoldlax.leagueapps.com/events/5242825-goalie-training-session-1214" target="_blank" rel="noopener">Register</a></td>
+              </tr>
+              <tr>
+                <td class="datecell"><span class="dow">Thu</span>12/17</td>
+                <td class="btncell"><a class="btn" href="https://blueandgoldlax.leagueapps.com/events/5242799-defense-training-session-1217" target="_blank" rel="noopener">Register</a></td>
+                <td class="btncell"><a class="btn" href="https://blueandgoldlax.leagueapps.com/events/5242783-offense-training-session-1217" target="_blank" rel="noopener">Register</a></td>
+                <td class="btncell"><a class="btn" href="https://blueandgoldlax.leagueapps.com/events/5242826-goalie-training-session-1217" target="_blank" rel="noopener">Register</a></td>
+              </tr>
+              <tr>
+                <td class="datecell"><span class="dow">Mon</span>12/21</td>
+                <td class="btncell"><a class="btn" href="https://blueandgoldlax.leagueapps.com/events/5242800-defense-training-session-1221" target="_blank" rel="noopener">Register</a></td>
+                <td class="btncell"><a class="btn" href="https://blueandgoldlax.leagueapps.com/events/5242784-offense-training-session-1221" target="_blank" rel="noopener">Register</a></td>
+                <td class="btncell"><a class="btn" href="https://blueandgoldlax.leagueapps.com/events/5242832-goalie-training-session-1221" target="_blank" rel="noopener">Register</a></td>
+              </tr>
+              <tr>
+                <td class="datecell"><span class="dow">Wed</span>12/23</td>
+                <td class="btncell"><a class="btn" href="https://blueandgoldlax.leagueapps.com/events/5242801-defense-training-session-1223" target="_blank" rel="noopener">Register</a></td>
+                <td class="btncell"><a class="btn" href="https://blueandgoldlax.leagueapps.com/events/5242785-offense-training-session-1223" target="_blank" rel="noopener">Register</a></td>
+                <td class="btncell"><a class="btn" href="https://blueandgoldlax.leagueapps.com/events/5242838-goalie-training-session-1223" target="_blank" rel="noopener">Register</a></td>
+              </tr>
+              <tr>
+                <td class="datecell"><span class="dow">Mon</span>12/28</td>
+                <td class="btncell"><a class="btn" href="https://blueandgoldlax.leagueapps.com/events/5242802-defense-training-session-1228" target="_blank" rel="noopener">Register</a></td>
+                <td class="btncell"><a class="btn" href="https://blueandgoldlax.leagueapps.com/events/5242787-offense-training-session-1228" target="_blank" rel="noopener">Register</a></td>
+                <td class="btncell"><a class="btn" href="https://blueandgoldlax.leagueapps.com/events/5242839-goalie-training-session-1228" target="_blank" rel="noopener">Register</a></td>
+              </tr>
+              <tr>
+                <td class="datecell"><span class="dow">Tue</span>12/29</td>
+                <td class="btncell"><a class="btn" href="https://blueandgoldlax.leagueapps.com/events/5242803-defense-training-session-1229" target="_blank" rel="noopener">Register</a></td>
+                <td class="btncell"><a class="btn" href="https://blueandgoldlax.leagueapps.com/events/5242788-offense-training-session-1229" target="_blank" rel="noopener">Register</a></td>
+                <td class="btncell"><a class="btn" href="https://blueandgoldlax.leagueapps.com/events/5242841-goalie-training-session-1229" target="_blank" rel="noopener">Register</a></td>
+              </tr>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+    <p class="reg-note">Register separately for each date. Enter code <strong style="color:var(--gold-400)">Winter25</strong> at checkout for 25% off.</p>
+  </section>
+
+  <footer>
+    <div class="sign">DUKES ELITE</div>
+    We're looking forward to a great few weeks of work with these groups.
+  </footer>
+
+</div>
+</body>
+</html>

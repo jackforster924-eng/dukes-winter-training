@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <title>Dukes Elite Winter Training</title>
-<meta name="claude:search" content="Registration page for Dukes Elite lacrosse Winter Training, December 2026, Classes of 2027-2034. Six training dates, times by age bracket, locations (La Salle College HS Flannery Field on 12/14, Arcadia University Indoor Bubble otherwise), $65 per session, Winter25 code for 25% off, and a sign-up table with 36 LeagueApps registration links by date, High School or Middle School, and position. White background, royal blue and Kelly green.">
+<meta name="claude:search" content="Registration page for Dukes Elite lacrosse Winter Training, December 2026, Classes of 2027-2034. Six training dates, times by age bracket, locations (La Salle College HS Flannery Field on 12/14, Arcadia University Indoor Bubble otherwise), $65 per session or $60 per session for all 6, indoor caps of 15 offense/defense and 4 goalies, Winter25 code for 25% off, and a sign-up table with 36 single-date LeagueApps registration links plus 6 all-sessions links by date, High School or Middle School, and position. White background, royal blue and Kelly green.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -54,6 +54,30 @@
   section { padding: 34px 0 6px; }
   h2 { font-family: var(--head); font-weight: 700; font-size: 22px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--royal-dark); margin: 0 0 14px; padding-bottom: 8px; border-bottom: 2px solid var(--ink); }
 
+  /* Calendar */
+  .calwrap { display: grid; grid-template-columns: minmax(0, 420px) 1fr; gap: 28px; align-items: start; margin-bottom: 24px; }
+  @media (max-width: 700px) { .calwrap { grid-template-columns: 1fr; gap: 18px; } }
+  .cal { border: 1px solid var(--rule); }
+  .cal-title { font-family: var(--head); font-weight: 700; font-size: 18px; letter-spacing: 0.06em; text-transform: uppercase; color: #fff; background: var(--royal); padding: 8px 12px; }
+  .cal-grid { display: grid; grid-template-columns: repeat(7, 1fr); }
+  .cal-dow { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--ink-3); text-align: center; padding: 6px 0; border-bottom: 1px solid var(--rule); background: #fafbfc; }
+  .cal-day { min-height: 46px; padding: 4px 5px; border-right: 1px solid var(--rule-soft); border-bottom: 1px solid var(--rule-soft); font-size: 13px; color: var(--ink-2); display: flex; flex-direction: column; }
+  .cal-day:nth-child(7n) { border-right: none; }
+  .cal-day.empty { background: #fafbfc; }
+  .cal-day.train { background: var(--royal); color: #fff; font-weight: 700; }
+  .cal-day.train.alt { background: var(--kelly-dark); }
+  .cal-day i { font-style: normal; font-weight: 600; font-size: 10px; margin-top: auto; opacity: 0.9; }
+  .cal-key { font-size: 12px; color: var(--ink-3); padding: 8px 12px; border-top: 1px solid var(--rule); display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+  .cal-key span { display: inline-block; width: 11px; height: 11px; }
+  .cal-key .k1 { background: var(--royal); }
+  .cal-key .k2 { background: var(--kelly-dark); margin-left: 10px; }
+  .addcal-h { font-weight: 700; font-size: 17px; }
+  .addcal p { color: var(--ink-2); font-size: 14px; margin: 4px 0 14px; }
+  a.cal-btn { display: block; text-decoration: none; font-weight: 700; font-size: 15px; color: var(--royal); border: 2px solid var(--royal); border-radius: 3px; padding: 10px 14px; margin-bottom: 10px; max-width: 320px; }
+  a.cal-btn::before { content: "+ "; }
+  a.cal-btn:hover { background: var(--royal-tint); }
+  @media (max-width: 700px) { a.cal-btn { max-width: none; text-align: center; } }
+
   /* Schedule */
   table.sched { width: 100%; border-collapse: collapse; font-size: 15px; }
   table.sched th { text-align: left; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--ink-3); padding: 8px 12px 8px 0; border-bottom: 1px solid var(--rule); }
@@ -86,7 +110,7 @@
 
   /* Pricing */
   .price { display: flex; flex-wrap: wrap; align-items: stretch; border: 1px solid var(--rule); }
-  .price > div { padding: 18px 20px; flex: 1 1 240px; }
+  .price > div { padding: 18px 20px; flex: 1 1 200px; }
   .price > div + div { border-left: 1px solid var(--rule); }
   @media (max-width: 600px) { .price > div + div { border-left: none; border-top: 1px solid var(--rule); } }
   .price .k { font-size: 13px; color: var(--ink-3); }
@@ -123,6 +147,9 @@
   a.btn { display: inline-block; font-weight: 700; font-size: 14px; color: #fff; background: var(--royal); padding: 7px 16px; border-radius: 3px; text-decoration: none; white-space: nowrap; }
   a.btn:hover { background: var(--royal-dark); }
   a.btn:focus-visible { outline: 2px solid var(--kelly); outline-offset: 2px; }
+  table.reg tr.allrow td { background: #f1f7f1; border-bottom: 2px solid var(--rule); }
+  a.btn.btn-all { background: var(--kelly-dark); }
+  a.btn.btn-all:hover { background: #1b5f25; }
   .reg-note { font-size: 14px; color: var(--ink-2); margin-top: 12px; }
   .reg-note b { color: var(--kelly-dark); letter-spacing: 0.04em; }
 
@@ -153,13 +180,29 @@
 
   <div class="facts">
     <div class="fact"><div class="v">6</div><div class="k">Sessions</div></div>
-    <div class="fact"><div class="v">$65</div><div class="k">Per session</div></div>
+    <div class="fact"><div class="v">$65</div><div class="k">Per session &middot; $60 for all 6</div></div>
     <div class="fact"><div class="v">25% off</div><div class="k">Dukes families</div></div>
     <div class="fact"><div class="v">8</div><div class="k">Coaches</div></div>
   </div>
 
   <section>
     <h2>Schedule</h2>
+    <div class="calwrap">
+      <div class="cal" aria-label="December 2026 training calendar">
+        <div class="cal-title">December 2026</div>
+        <div class="cal-grid">
+          <div class="cal-dow">Sun</div><div class="cal-dow">Mon</div><div class="cal-dow">Tue</div><div class="cal-dow">Wed</div><div class="cal-dow">Thu</div><div class="cal-dow">Fri</div><div class="cal-dow">Sat</div>
+          <div class="cal-day empty"></div><div class="cal-day empty"></div><div class="cal-day"><span>1</span></div><div class="cal-day"><span>2</span></div><div class="cal-day"><span>3</span></div><div class="cal-day"><span>4</span></div><div class="cal-day"><span>5</span></div><div class="cal-day"><span>6</span></div><div class="cal-day"><span>7</span></div><div class="cal-day"><span>8</span></div><div class="cal-day"><span>9</span></div><div class="cal-day"><span>10</span></div><div class="cal-day"><span>11</span></div><div class="cal-day"><span>12</span></div><div class="cal-day"><span>13</span></div><div class="cal-day train alt"><span>14</span><i>La Salle</i></div><div class="cal-day"><span>15</span></div><div class="cal-day"><span>16</span></div><div class="cal-day train"><span>17</span><i>Arcadia</i></div><div class="cal-day"><span>18</span></div><div class="cal-day"><span>19</span></div><div class="cal-day"><span>20</span></div><div class="cal-day train"><span>21</span><i>Arcadia</i></div><div class="cal-day"><span>22</span></div><div class="cal-day train"><span>23</span><i>Arcadia</i></div><div class="cal-day"><span>24</span></div><div class="cal-day"><span>25</span></div><div class="cal-day"><span>26</span></div><div class="cal-day"><span>27</span></div><div class="cal-day train"><span>28</span><i>Arcadia</i></div><div class="cal-day train"><span>29</span><i>Arcadia</i></div><div class="cal-day"><span>30</span></div><div class="cal-day"><span>31</span></div><div class="cal-day empty"></div><div class="cal-day empty"></div>
+        </div>
+        <div class="cal-key"><span class="k1"></span>Arcadia (indoor) <span class="k2"></span>La Salle (outdoor)</div>
+      </div>
+      <div class="addcal">
+        <div class="addcal-h">Add all 6 dates to your calendar</div>
+        <p>Adds every session with the right time and location. Opens straight into iPhone and Outlook calendars; for Google Calendar, import the downloaded file.</p>
+        <a class="cal-btn" href="dukes-winter-hs.ics" download>High School &middot; 7:15&ndash;8:30 PM</a>
+        <a class="cal-btn" href="dukes-winter-ms.ics" download>Middle School &middot; 6:00&ndash;7:15 PM</a>
+      </div>
+    </div>
     <table class="sched">
       <tr><th>Date</th><th>Day</th><th>Location</th></tr>
       <tr class="alt"><td class="d">Dec 14</td><td class="w">Monday</td><td class="v">La Salle College HS, Flannery Field</td></tr>
@@ -213,16 +256,22 @@
     <h2>Cost</h2>
     <div class="price">
       <div>
-        <div class="k">Per session</div>
-        <div class="amt">$65 <small>paid on LeagueApps</small></div>
+        <div class="k">Single date</div>
+        <div class="amt">$65 <small>per session</small></div>
+        <div class="note">Pick any of the 6 dates.</div>
       </div>
       <div>
-        <div class="k">Dukes families discount code</div>
+        <div class="k">All 6 sessions</div>
+        <div class="amt">$60 <small>per session</small></div>
+        <div class="note">$360 total. Save $30.</div>
+      </div>
+      <div>
+        <div class="k">Dukes families code</div>
         <div class="code">Winter25</div>
         <div class="note">25% off at checkout.</div>
       </div>
     </div>
-    <div class="notice"><strong>Spots are limited and Dukes families get priority.</strong> Any open spots go to the public on Thursday.</div>
+    <div class="notice"><strong>Spots are limited.</strong> Indoor sessions (Dec 17&ndash;29) are capped at 15 players for offense and defense and 4 goalies. Dukes families get priority; any open spots go to the public on Thursday.</div>
   </section>
 
   <section>
@@ -238,6 +287,12 @@
         <div class="panel panel-hs"><div class="reg-scroll">
 <table class="reg">
               <tr><th>Date</th><th class="posth">Defense</th><th class="posth">Offense</th><th class="posth">Goalies</th></tr>
+              <tr class="allrow">
+                <td class="datecell">All 6<span class="locflag">$60/session</span></td>
+                <td class="btncell"><a class="btn btn-all" href="https://blueandgoldlax.leagueapps.com/events/5243230-defense-training-all-6-sessions" target="_blank" rel="noopener">Register</a></td>
+                <td class="btncell"><a class="btn btn-all" href="https://blueandgoldlax.leagueapps.com/events/5243269-offense-training--all-6-sessions" target="_blank" rel="noopener">Register</a></td>
+                <td class="btncell"><a class="btn btn-all" href="https://blueandgoldlax.leagueapps.com/events/5243259-goalie-training-all-6-sessions" target="_blank" rel="noopener">Register</a></td>
+              </tr>
               <tr>
                 <td class="datecell"><span class="dow">Mon</span>12/14<span class="locflag">La Salle HS</span></td>
                 <td class="btncell"><a class="btn" href="https://blueandgoldlax.leagueapps.com/events/5243231-defense-training-session-1214" target="_blank" rel="noopener">Register</a></td>
@@ -279,6 +334,12 @@
         <div class="panel panel-ms"><div class="reg-scroll">
 <table class="reg">
               <tr><th>Date</th><th class="posth">Defense</th><th class="posth">Offense</th><th class="posth">Goalies</th></tr>
+              <tr class="allrow">
+                <td class="datecell">All 6<span class="locflag">$60/session</span></td>
+                <td class="btncell"><a class="btn btn-all" href="https://blueandgoldlax.leagueapps.com/events/5242797-defense-training-all-6-sessions" target="_blank" rel="noopener">Register</a></td>
+                <td class="btncell"><a class="btn btn-all" href="https://blueandgoldlax.leagueapps.com/events/5242718-offense-training--all-6-sessions" target="_blank" rel="noopener">Register</a></td>
+                <td class="btncell"><a class="btn btn-all" href="https://blueandgoldlax.leagueapps.com/events/5242824-goalie-training-all-6-sessions" target="_blank" rel="noopener">Register</a></td>
+              </tr>
               <tr>
                 <td class="datecell"><span class="dow">Mon</span>12/14<span class="locflag">La Salle HS</span></td>
                 <td class="btncell"><a class="btn" href="https://blueandgoldlax.leagueapps.com/events/5242798-defense-training-session-1214" target="_blank" rel="noopener">Register</a></td>
@@ -319,7 +380,7 @@
         </div></div>
       </div>
     </div>
-    <p class="reg-note">Each date is a separate registration. Use code <b>Winter25</b> at checkout for 25% off.</p>
+    <p class="reg-note">Green buttons sign you up for all 6 sessions at $60 each ($360). Blue buttons are single dates at $65. Use code <b>Winter25</b> at checkout for 25% off.</p>
   </section>
 
   <footer>

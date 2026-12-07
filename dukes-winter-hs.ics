@@ -1,0 +1,61 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Dukes Elite//Winter Training//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Dukes Winter Training
+BEGIN:VEVENT
+UID:dukes-winter-hs-20261214@dukes-winter-training
+DTSTAMP:20261207T180000Z
+DTSTART:20261215T001500Z
+DTEND:20261215T013000Z
+SUMMARY:Dukes Winter Training - High School (2027-2030)
+LOCATION:La Salle College High School\, Flannery Field\, Wyndmoor\, PA
+DESCRIPTION:Dukes Elite Winter Training. 55 min positional work\, 20 min live reps. Register: https://dukes-winter-training.netlify.app/
+END:VEVENT
+BEGIN:VEVENT
+UID:dukes-winter-hs-20261217@dukes-winter-training
+DTSTAMP:20261207T180000Z
+DTSTART:20261218T001500Z
+DTEND:20261218T013000Z
+SUMMARY:Dukes Winter Training - High School (2027-2030)
+LOCATION:Arcadia University Indoor Bubble\, 450 S. Easton Road\, Glenside\, PA 19038
+DESCRIPTION:Dukes Elite Winter Training. 55 min positional work\, 20 min live reps. Register: https://dukes-winter-training.netlify.app/
+END:VEVENT
+BEGIN:VEVENT
+UID:dukes-winter-hs-20261221@dukes-winter-training
+DTSTAMP:20261207T180000Z
+DTSTART:20261222T001500Z
+DTEND:20261222T013000Z
+SUMMARY:Dukes Winter Training - High School (2027-2030)
+LOCATION:Arcadia University Indoor Bubble\, 450 S. Easton Road\, Glenside\, PA 19038
+DESCRIPTION:Dukes Elite Winter Training. 55 min positional work\, 20 min live reps. Register: https://dukes-winter-training.netlify.app/
+END:VEVENT
+BEGIN:VEVENT
+UID:dukes-winter-hs-20261223@dukes-winter-training
+DTSTAMP:20261207T180000Z
+DTSTART:20261224T001500Z
+DTEND:20261224T013000Z
+SUMMARY:Dukes Winter Training - High School (2027-2030)
+LOCATION:Arcadia University Indoor Bubble\, 450 S. Easton Road\, Glenside\, PA 19038
+DESCRIPTION:Dukes Elite Winter Training. 55 min positional work\, 20 min live reps. Register: https://dukes-winter-training.netlify.app/
+END:VEVENT
+BEGIN:VEVENT
+UID:dukes-winter-hs-20261228@dukes-winter-training
+DTSTAMP:20261207T180000Z
+DTSTART:20261229T001500Z
+DTEND:20261229T013000Z
+SUMMARY:Dukes Winter Training - High School (2027-2030)
+LOCATION:Arcadia University Indoor Bubble\, 450 S. Easton Road\, Glenside\, PA 19038
+DESCRIPTION:Dukes Elite Winter Training. 55 min positional work\, 20 min live reps. Register: https://dukes-winter-training.netlify.app/
+END:VEVENT
+BEGIN:VEVENT
+UID:dukes-winter-hs-20261229@dukes-winter-training
+DTSTAMP:20261207T180000Z
+DTSTART:20261230T001500Z
+DTEND:20261230T013000Z
+SUMMARY:Dukes Winter Training - High School (2027-2030)
+LOCATION:Arcadia University Indoor Bubble\, 450 S. Easton Road\, Glenside\, PA 19038
+DESCRIPTION:Dukes Elite Winter Training. 55 min positional work\, 20 min live reps. Register: https://dukes-winter-training.netlify.app/
+END:VEVENT
+END:VCALENDAR
